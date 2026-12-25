@@ -1,5 +1,9 @@
 # CLI Tools
 
+![Project preview](docs/project-preview.webp)
+
+Actual terminal commands with non-private sample data.
+
 A grab bag of small command-line helpers. Add \`sh/\` to your PATH or symlink the scripts you need.
 
 These scripts are sourced from [EvanHahn/dotfiles](https://codeberg.org/EvanHahn/dotfiles) (`home/bin/bin`).
